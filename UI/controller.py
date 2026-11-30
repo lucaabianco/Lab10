@@ -17,3 +17,14 @@ class Controller:
         * Lista di Collegamenti che superano l'importo indicato come soglia
         """
         # TODO
+        soglia_importo = self._view.importo_medio_minimo.value
+        if soglia_importo.isalpha() :
+            self._view.show_alert(f"Inserire un valore valido!")
+            return
+        if soglia_importo == "":
+            self._view.show_alert(f"Inserire un valore!")
+            return
+
+
+
+
