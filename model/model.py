@@ -21,7 +21,8 @@ class Model:
         if self._nodes is None or self._edges is None:
             raise RuntimeError("Impossibile leggere i dati del database")
 
-        self.G = nx.Graph
+        self.G = nx.Graph()
+
         self.G.add_nodes_from(self._nodes)
 
         id_map = {}

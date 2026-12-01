@@ -38,7 +38,7 @@ class Controller:
         self._view.lista_visualizzazione.controls.append(ft.Text(f"Numero di collegamenti: {self._model.get_num_edges()}"))
 
         for filiale1, filiale2, dati in self._model.get_all_edges():
-            self._view.lista_visualizzazione.controls.append(ft.Text(f"{filiale1.nome} -> {filiale2.nome}: f{dati["weight"]:.2f} €"))
+            self._view.lista_visualizzazione.controls.append(ft.Text(f"{filiale1.nome} -> {filiale2.nome}: {dati["weight"]:.2f} €"))
 
         self._view.update()
 
